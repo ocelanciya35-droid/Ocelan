@@ -1,0 +1,6 @@
+{
+  "name": "نظام جرد وإدارة المخازن",
+  "description": "نظام متكامل لإدارة المخازن وفواتير الصادر والوارد والجرد الشهري والسنوي مرتبط مع Google Sheets وملفات Excel",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
